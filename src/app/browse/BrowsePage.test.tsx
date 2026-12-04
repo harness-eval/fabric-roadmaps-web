@@ -7,9 +7,12 @@ describe('BrowsePage', () => {
     render(<BrowsePage />);
 
     expect(screen.getByTestId('browse-heading')).toHaveTextContent('Roadmaps');
-    expect(screen.getByTestId('browse-intro')).toBeInTheDocument();
-    expect(screen.queryByRole('list')).not.toBeInTheDocument();
+    expect(screen.getByTestId('browse-intro')).toHaveTextContent(
+      'Learning paths written by people at Fabric',
+    );
     expect(screen.queryByTestId('roadmap-card')).not.toBeInTheDocument();
     expect(screen.queryByTestId('empty-state')).not.toBeInTheDocument();
+    expect(screen.queryByText('Continue learning')).not.toBeInTheDocument();
+    expect(screen.queryByText('All roadmaps')).not.toBeInTheDocument();
   });
 });

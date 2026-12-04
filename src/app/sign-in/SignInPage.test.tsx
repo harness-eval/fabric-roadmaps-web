@@ -23,7 +23,7 @@ describe('SignInPage', () => {
       'href',
       expect.stringContaining('/auth/sso/start'),
     );
-    expect(screen.getByTestId('button-primary')).toHaveTextContent(
+    expect(screen.getByTestId('sign-in-sso-link')).toHaveTextContent(
       'Sign in with SSO',
     );
   });
